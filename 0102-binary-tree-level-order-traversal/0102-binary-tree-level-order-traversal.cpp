@@ -12,10 +12,10 @@
 class Solution {
 public:
     vector<vector<int>> levelOrder(TreeNode* root) {
-        vector<vector<int>> res;
         if(root == nullptr){
-            return res;
+            return {};
         }
+        vector<vector<int>> res;
         queue<TreeNode*> q;
         q.push(root);
         while(!q.empty()){
